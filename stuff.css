@@ -1,0 +1,42 @@
+body {
+	font-family: Arial, sans-serif;
+	background: #e0e7ef;
+	margin: 0;
+	padding: 0;
+}
+
+.weather-app {
+	background: #fff;
+	max-width: 350px;
+	margin: 60px auto;
+	padding: 30px 25px;
+	border-radius: 10px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+	text-align: center;
+}
+
+#cityInput {
+	padding: 8px;
+	width: 70%;
+	border: 1px solid #bbb;
+	border-radius: 4px;
+	margin-bottom: 10px;
+}
+
+#getWeatherBtn {
+	padding: 8px 16px;
+	background: #3498db;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	margin-left: 5px;
+}
+#getWeatherBtn:hover {
+	background: #217dbb;
+}
+
+#weatherResult {
+	margin-top: 20px;
+	font-size: 1.1em;
+}
